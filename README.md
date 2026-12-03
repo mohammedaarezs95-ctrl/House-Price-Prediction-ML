@@ -168,7 +168,7 @@ git clone https://github.com/mohammedaarezs95-ctrl/House-Price-Prediction-ML
 ### 2. Open the Project Folder
 
 ```bash
-cd House_Price_Prediction_Project
+cd House-Price-Prediction-ML
 ```
 
 ### 3. Install Required Dependencies
