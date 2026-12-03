@@ -200,7 +200,7 @@ http://localhost:8501
 ## 📂 Project Structure
 
 ```text
-House_Price_Prediction_Project/
+House-Price-Prediction-ML/
 │
 ├── app.py
 ├── train_model.py
@@ -219,7 +219,7 @@ House_Price_Prediction_Project/
     └── application screenshots
 ```
 
-*Note: The trained model and output files are generated after running the training script. Include the actual generated files when uploading your project.*
+*Note: The trained model and output files are included in this repository. If they are missing after downloading the project, run the training script to generate them.*
 
 ## 📚 Model Training
 
