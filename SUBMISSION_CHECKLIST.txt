@@ -1,0 +1,10 @@
+FINAL SUBMISSION CHECKLIST
+[ ] Run: pip install -r requirements.txt
+[ ] Run: python train_model.py
+[ ] Confirm house_price_model.joblib exists
+[ ] Review outputs/metrics.json and copy actual metrics into report/PPT
+[ ] Review generated EDA charts
+[ ] Run: streamlit run app.py
+[ ] Take genuine screenshots and save them in screenshots/
+[ ] Test the application before the live demonstration
+[ ] Submit source code, dataset source, model, app, PDF, PPT, screenshots and README
