@@ -162,7 +162,7 @@ After entering the details, users can click the **Predict House Value** button t
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/mohammedaarezs95-ctrl/House-Price-Prediction-ML
 ```
 
 ### 2. Open the Project Folder
