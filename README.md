@@ -212,7 +212,7 @@ House_Price_Prediction_Project/
 ├── Project_Presentation.pptx
 │
 ├── outputs/
-│   ├── model_metrics.json
+│   ├── metrics.json
 │   └── EDA visualizations
 │
 └── screenshots/
