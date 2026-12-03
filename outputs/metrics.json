@@ -1,0 +1,21 @@
+{
+  "dataset": "California Housing",
+  "rows_after_duplicate_removal": 20640,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "MAE_target_units_100k_USD": 0.5332001304956565,
+  "MSE_target_units_squared": 0.5558915986952444,
+  "RMSE_target_units_100k_USD": 0.7455813830127764,
+  "R2": 0.5757877060324508,
+  "note": "Target values are in units of $100,000. Multiply predictions and MAE/RMSE by 100,000 for USD."
+}
